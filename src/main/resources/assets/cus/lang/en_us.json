@@ -1,9 +1,8 @@
 {
-  "title.cus.config": "CUS Config",
-  "category.cus.blocks": "Blocks",
+  "title.cus.config": "CUS Revived Settings",
   "category.cus.general": "General",
-  "entry.cus.blocks": "Blocks",
-  "entry.cus.blocks.desc": "Specify the Blocks that should be Suppressed",
-  "error.cus.parse_identifier": "§cThere was an Error parsing tge ID, %s is not a Valid ID",
-  "error.cus.block_non_existant": "$cThe Block %s does Not Exist"
+  "entry.cus.servers": "Server addresses",
+  "entry.cus.servers.desc": "Enable suppression for the other listed blocks on these servers. Include the port if you entered one when adding the server.",
+  "entry.cus.blocks": "Block IDs",
+  "entry.cus.blocks.desc": "Note blocks are suppressed on all multiplayer servers when listed here. Other listed blocks are suppressed on the configured servers."
 }

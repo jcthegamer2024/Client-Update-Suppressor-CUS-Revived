@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "cus",
   "version": "${version}",
-  "name": "ClientUpdateSuppressor [CUS]",
-  "description": "A Library Mod that adds Game Engine like Features for Modders",
+  "name": "CUS Revived",
+  "description": "Suppresses client-side neighbor updates that cause custom blocks to flicker.",
   "authors": [],
   "contact": {},
   "license": "MIT",
@@ -13,19 +13,16 @@
     "client": [
       "net.villagerzock.cus.client.NoteBlockUpdateSuppressorClient"
     ],
-    "main": [
-      "net.villagerzock.cus.NoteBlockUpdateSuppressor"
-    ],
     "modmenu": [
       "net.villagerzock.cus.modmenu.NoteBlockUpdateSuppressorModMenu"
     ]
   },
   "mixins": [
-    "untitled.mixins.json"
+    "cus.mixins.json"
   ],
   "depends": {
     "fabricloader": ">=${loader_version}",
-    "fabric": "*",
-    "minecraft": "${minecraft_version}"
+    "minecraft": "${minecraft_version}",
+    "java": ">=${java_version}"
   }
 }
